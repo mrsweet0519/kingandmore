@@ -2,7 +2,7 @@
 
 라이프스타일 커머스 브랜드 **킹앤모어**의 공식 안내 페이지입니다.
 
-- 사이트: https://mrsweet0519.github.io/kingandmore/
+- 사이트: https://kingandmore.co.kr/
 - 운영: 이셀컴퍼니 (대표 정구화) · 사업자등록번호 867-48-01082
 - 문의: 010-8385-1433 · mrsweet0519@naver.com
 

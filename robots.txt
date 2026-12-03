@@ -8,4 +8,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://mrsweet0519.github.io/kingandmore/sitemap.xml
+Sitemap: https://kingandmore.co.kr/sitemap.xml
